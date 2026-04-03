@@ -1,0 +1,41 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+pydantic
+python-multipart
+
+# LangChain & AI
+langchain
+langchain-community
+langchain-google-genai
+langchain-google-vertexai
+langchain-text-splitters
+
+# Google Cloud
+vertexai
+google-generativeai
+
+# Document Processing
+PyMuPDF
+pypdf
+docx2txt
+unstructured
+unstructured[pdf]
+
+# Vector Store
+faiss-cpu
+
+# Frontend
+streamlit
+streamlit-chat
+
+# AI Providers
+groq
+langchain-groq
+numpy
+python-jose[cryptography]
+passlib[bcrypt]
+httpx
+aiofiles
+pillow
